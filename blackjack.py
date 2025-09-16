@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Blackjack - Curses UI Edition
+Blackjack
 
-Based on solitare.py UI by @literal-gargoyle
+made by @literal-gargoyle
 Controls:
   Enter/Space ... Confirm selection
   H ............. Hit
